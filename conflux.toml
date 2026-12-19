@@ -1,0 +1,6 @@
+repository = "ch55secake/convoy"
+
+[artifacts]
+github_digests = true
+archive = "convoy-{os}-{arch}"
+targets = ["linux/amd64", "linux/arm64", "darwin/amd64", "darwin/arm64"]
